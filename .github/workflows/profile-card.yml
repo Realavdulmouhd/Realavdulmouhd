@@ -1,0 +1,62 @@
+# redraws the profile card once a day (05:17 in Nigeria) and when the tools
+# change. the card and its stats live on the `card` branch, so main keeps
+# only my own commits. last run's stats come back from that branch first, so
+# only repos that moved get walked again. the commit goes through the API and
+# comes out Verified.
+#
+# STATS_TOKEN is optional: a classic token with repo + read:user. with it,
+# private repos count in the totals (names never get written). without it,
+# only public data shows.
+name: Refresh profile card
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "assets/**"
+      - "tools/**"
+      - ".github/workflows/profile-card.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bring back last run's card
+        run: |
+          mkdir -p card
+          if git fetch --depth=1 origin card; then
+            git archive FETCH_HEAD | tar -x -C card
+          else
+            echo "no card branch yet, starting fresh"
+          fi
+
+      - name: Fetch stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python tools/fetch_stats.py
+
+      - name: Draw card and buttons
+        run: |
+          python tools/build_card.py
+          python tools/build_links.py
+
+      - name: Publish to the card branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/commit_card.py
