@@ -1,0 +1,188 @@
+{
+  "created": "2022-11-20T20:23:55Z",
+  "repos": 8,
+  "repos_public": 8,
+  "stars": 5,
+  "languages": [
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
+      "bytes": 563861
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 550437
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 117005
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 79822
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 56857
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "bytes": 41275
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 27131
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "bytes": 4508
+    },
+    {
+      "name": "CMake",
+      "color": "#DA3434",
+      "bytes": 2535
+    },
+    {
+      "name": "Ruby",
+      "color": "#701516",
+      "bytes": 1962
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 1746
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 1557
+    },
+    {
+      "name": "SCSS",
+      "color": "#c6538c",
+      "bytes": 1425
+    },
+    {
+      "name": "Mako",
+      "color": "#7e858d",
+      "bytes": 635
+    },
+    {
+      "name": "TeX",
+      "color": "#3D6117",
+      "bytes": 317
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "bytes": 135
+    },
+    {
+      "name": "Objective-C",
+      "color": "#438eff",
+      "bytes": 38
+    }
+  ],
+  "weeks": [
+    0,
+    0,
+    5,
+    1,
+    2,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    81,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    30,
+    69
+  ],
+  "weeks_from": "2025-12-14",
+  "year_total": 202,
+  "streak": 0,
+  "streak_best": 4,
+  "latest": {
+    "repo": "SentinelAI",
+    "date": "2026-12-09"
+  },
+  "commits": 283,
+  "added": 143226,
+  "deleted": 20505,
+  "hours": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    61,
+    6,
+    23,
+    3,
+    1,
+    2,
+    2,
+    3,
+    4,
+    10,
+    11,
+    9,
+    15,
+    28,
+    12
+  ],
+  "week_added": 58597,
+  "week_deleted": 2781,
+  "loc": 122721,
+  "updated": "2026-12-11T14:32:59Z"
+}
