@@ -1,33 +1,38 @@
 {
   "created": "2022-11-20T20:23:55Z",
-  "repos": 8,
+  "repos": 25,
   "repos_public": 8,
   "stars": 5,
   "languages": [
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 709904
+    },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 563861
     },
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "bytes": 550437
-    },
-    {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 117005
+      "bytes": 416804
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 79822
+      "bytes": 80177
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 56857
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 45785
     },
     {
       "name": "C++",
@@ -53,11 +58,6 @@
       "name": "Ruby",
       "color": "#701516",
       "bytes": 1962
-    },
-    {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 1746
     },
     {
       "name": "Swift",
@@ -91,7 +91,6 @@
     }
   ],
   "weeks": [
-    0,
     0,
     5,
     1,
@@ -142,47 +141,48 @@
     0,
     0,
     30,
-    69
+    78,
+    2
   ],
-  "weeks_from": "2025-12-14",
-  "year_total": 202,
-  "streak": 0,
+  "weeks_from": "2025-12-21",
+  "year_total": 213,
+  "streak": 2,
   "streak_best": 4,
   "latest": {
-    "repo": "SentinelAI",
-    "date": "2026-12-09"
+    "repo": "aegishand-ai",
+    "date": "2026-12-12"
   },
-  "commits": 283,
-  "added": 143226,
-  "deleted": 20505,
+  "commits": 337,
+  "added": 177755,
+  "deleted": 23320,
   "hours": [
-    1,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    61,
-    6,
-    23,
-    3,
-    1,
-    2,
-    2,
-    3,
     4,
-    10,
-    11,
+    3,
+    2,
+    4,
+    2,
+    2,
+    3,
+    3,
+    2,
+    67,
     9,
-    15,
-    28,
-    12
+    25,
+    10,
+    4,
+    4,
+    5,
+    5,
+    8,
+    14,
+    16,
+    12,
+    20,
+    30,
+    14
   ],
-  "week_added": 58597,
-  "week_deleted": 2781,
-  "loc": 122721,
-  "updated": "2026-12-11T14:32:59Z"
+  "week_added": 58778,
+  "week_deleted": 2782,
+  "loc": 154435,
+  "updated": "2026-12-12T19:44:54Z"
 }
