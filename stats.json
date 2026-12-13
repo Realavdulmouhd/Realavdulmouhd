@@ -142,19 +142,19 @@
     0,
     30,
     78,
-    2
+    3
   ],
   "weeks_from": "2025-12-21",
-  "year_total": 213,
+  "year_total": 214,
   "streak": 2,
   "streak_best": 4,
   "latest": {
-    "repo": "aegishand-ai",
-    "date": "2026-12-12"
+    "repo": "realavdulmouhd.github.io",
+    "date": "2026-12-13"
   },
-  "commits": 337,
-  "added": 177755,
-  "deleted": 23320,
+  "commits": 338,
+  "added": 177756,
+  "deleted": 23321,
   "hours": [
     4,
     3,
@@ -174,15 +174,15 @@
     5,
     5,
     8,
-    14,
+    15,
     16,
     12,
     20,
     30,
     14
   ],
-  "week_added": 58778,
-  "week_deleted": 2782,
+  "week_added": 1,
+  "week_deleted": 1,
   "loc": 154435,
-  "updated": "2026-12-12T19:44:54Z"
+  "updated": "2026-12-13T19:11:54Z"
 }
