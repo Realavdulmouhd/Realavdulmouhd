@@ -1,13 +1,13 @@
 {
   "created": "2022-11-20T20:23:55Z",
   "repos": 24,
-  "repos_public": 8,
-  "stars": 11,
+  "repos_public": 9,
+  "stars": 15,
   "languages": [
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 709904
+      "bytes": 819464
     },
     {
       "name": "Dart",
@@ -17,12 +17,17 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 416804
+      "bytes": 502224
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 80177
+      "bytes": 80530
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "bytes": 75246
     },
     {
       "name": "PLpgSQL",
@@ -32,12 +37,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 45785
-    },
-    {
-      "name": "C++",
-      "color": "#f34b7d",
-      "bytes": 41275
+      "bytes": 55009
     },
     {
       "name": "JavaScript",
@@ -47,12 +47,12 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 4508
+      "bytes": 5327
     },
     {
       "name": "CMake",
       "color": "#DA3434",
-      "bytes": 2535
+      "bytes": 3130
     },
     {
       "name": "Ruby",
@@ -140,21 +140,21 @@
     5,
     0,
     0,
-    12,
+    26,
     78,
-    3
+    23
   ],
   "weeks_from": "2025-12-21",
-  "year_total": 194,
-  "streak": 0,
+  "year_total": 228,
+  "streak": 2,
   "streak_best": 4,
   "latest": {
-    "repo": "SentinelAI",
+    "repo": "QazaqShield-AI",
     "date": "2026-12-17"
   },
-  "commits": 327,
-  "added": 177756,
-  "deleted": 23321,
+  "commits": 355,
+  "added": 217735,
+  "deleted": 23622,
   "hours": [
     4,
     3,
@@ -168,9 +168,9 @@
     67,
     9,
     25,
-    10,
-    4,
-    4,
+    19,
+    20,
+    7,
     5,
     5,
     8,
@@ -181,8 +181,8 @@
     30,
     14
   ],
-  "week_added": 1,
-  "week_deleted": 1,
-  "loc": 154435,
-  "updated": "2026-12-17T11:00:38Z"
+  "week_added": 20811,
+  "week_deleted": 179,
+  "loc": 194113,
+  "updated": "2026-12-18T10:37:19Z"
 }
