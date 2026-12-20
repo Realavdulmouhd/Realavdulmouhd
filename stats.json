@@ -91,7 +91,6 @@
     }
   ],
   "weeks": [
-    0,
     5,
     1,
     2,
@@ -142,11 +141,12 @@
     0,
     26,
     78,
-    23
+    23,
+    0
   ],
-  "weeks_from": "2025-12-21",
+  "weeks_from": "2025-12-28",
   "year_total": 228,
-  "streak": 2,
+  "streak": 0,
   "streak_best": 4,
   "latest": {
     "repo": "QazaqShield-AI",
@@ -181,8 +181,8 @@
     30,
     14
   ],
-  "week_added": 20811,
-  "week_deleted": 179,
+  "week_added": 0,
+  "week_deleted": 0,
   "loc": 194113,
-  "updated": "2026-12-19T10:06:48Z"
+  "updated": "2026-12-20T10:12:54Z"
 }
