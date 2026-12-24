@@ -7,17 +7,17 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 819464
+      "bytes": 999520
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 601272
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 563861
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "bytes": 502224
     },
     {
       "name": "HTML",
@@ -30,19 +30,19 @@
       "bytes": 75246
     },
     {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 69270
+    },
+    {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 56857
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 55009
-    },
-    {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 27131
+      "bytes": 27671
     },
     {
       "name": "Shell",
@@ -53,6 +53,11 @@
       "name": "CMake",
       "color": "#DA3434",
       "bytes": 3130
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 2072
     },
     {
       "name": "Ruby",
@@ -72,7 +77,7 @@
     {
       "name": "Mako",
       "color": "#7e858d",
-      "bytes": 635
+      "bytes": 1186
     },
     {
       "name": "TeX",
@@ -110,10 +115,10 @@
     0,
     1,
     0,
+    18,
+    4,
     1,
     0,
-    1,
-    0,
     0,
     0,
     0,
@@ -131,7 +136,7 @@
     0,
     0,
     1,
-    80,
+    82,
     0,
     0,
     0,
@@ -141,20 +146,20 @@
     0,
     26,
     78,
-    23,
-    1
+    35,
+    26
   ],
   "weeks_from": "2025-12-28",
-  "year_total": 230,
-  "streak": 1,
+  "year_total": 290,
+  "streak": 3,
   "streak_best": 4,
   "latest": {
     "repo": "QalaAir",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
-  "commits": 357,
-  "added": 217935,
-  "deleted": 23622,
+  "commits": 413,
+  "added": 236814,
+  "deleted": 24035,
   "hours": [
     4,
     3,
@@ -166,23 +171,23 @@
     3,
     3,
     67,
-    9,
+    15,
     25,
+    19,
     20,
-    20,
-    7,
-    5,
-    5,
     8,
+    5,
+    5,
+    10,
     15,
-    15,
-    12,
     20,
-    30,
+    12,
+    23,
+    31,
     14
   ],
-  "week_added": 201,
-  "week_deleted": 0,
-  "loc": 194313,
-  "updated": "2026-12-23T11:34:29Z"
+  "week_added": 16697,
+  "week_deleted": 403,
+  "loc": 212779,
+  "updated": "2026-12-24T11:37:04Z"
 }
