@@ -12,7 +12,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 601272
+      "bytes": 758332
     },
     {
       "name": "Dart",
@@ -22,17 +22,17 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 80530
+      "bytes": 85566
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 80615
     },
     {
       "name": "C++",
       "color": "#f34b7d",
       "bytes": 75246
-    },
-    {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 69270
     },
     {
       "name": "PLpgSQL",
@@ -119,13 +119,13 @@
     4,
     1,
     0,
+    1,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0,
@@ -147,18 +147,18 @@
     26,
     78,
     35,
-    26
+    33
   ],
   "weeks_from": "2025-12-28",
-  "year_total": 290,
-  "streak": 3,
+  "year_total": 299,
+  "streak": 1,
   "streak_best": 4,
   "latest": {
-    "repo": "QalaAir",
-    "date": "2026-12-24"
+    "repo": "wormlab",
+    "date": "2026-12-26"
   },
-  "commits": 413,
-  "added": 236814,
+  "commits": 427,
+  "added": 250125,
   "deleted": 24035,
   "hours": [
     4,
@@ -168,26 +168,26 @@
     2,
     2,
     3,
-    3,
-    3,
-    67,
-    15,
-    25,
-    19,
-    20,
+    4,
+    4,
+    68,
+    16,
+    28,
+    21,
+    22,
     8,
-    5,
+    6,
     5,
     10,
     15,
-    20,
+    21,
     12,
     23,
     31,
     14
   ],
-  "week_added": 16697,
+  "week_added": 26358,
   "week_deleted": 403,
-  "loc": 212779,
-  "updated": "2026-12-25T11:36:55Z"
+  "loc": 226090,
+  "updated": "2026-12-26T11:01:48Z"
 }
