@@ -1,7 +1,7 @@
 {
   "created": "2022-11-20T20:23:55Z",
   "repos": 24,
-  "repos_public": 11,
+  "repos_public": 12,
   "stars": 15,
   "languages": [
     {
@@ -96,7 +96,6 @@
     }
   ],
   "weeks": [
-    5,
     1,
     2,
     1,
@@ -147,9 +146,10 @@
     26,
     78,
     35,
-    33
+    33,
+    0
   ],
-  "weeks_from": "2025-12-28",
+  "weeks_from": "2026-01-04",
   "year_total": 299,
   "streak": 1,
   "streak_best": 4,
@@ -186,8 +186,8 @@
     31,
     14
   ],
-  "week_added": 26358,
-  "week_deleted": 403,
+  "week_added": 0,
+  "week_deleted": 0,
   "loc": 226090,
-  "updated": "2026-12-26T11:01:48Z"
+  "updated": "2026-12-27T11:13:02Z"
 }
