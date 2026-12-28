@@ -1,18 +1,23 @@
 {
   "created": "2022-11-20T20:23:55Z",
   "repos": 24,
-  "repos_public": 12,
+  "repos_public": 13,
   "stars": 15,
   "languages": [
     {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 4046933
+    },
+    {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 999520
+      "bytes": 1656586
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 758332
+      "bytes": 1472872
     },
     {
       "name": "Dart",
@@ -20,14 +25,9 @@
       "bytes": 563861
     },
     {
-      "name": "HTML",
-      "color": "#e34c26",
-      "bytes": 85566
-    },
-    {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 80615
+      "bytes": 135609
     },
     {
       "name": "C++",
@@ -42,7 +42,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 27671
+      "bytes": 38411
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 5719
     },
     {
       "name": "Shell",
@@ -55,14 +60,14 @@
       "bytes": 3130
     },
     {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 2072
-    },
-    {
       "name": "Ruby",
       "color": "#701516",
       "bytes": 1962
+    },
+    {
+      "name": "Mako",
+      "color": "#7e858d",
+      "bytes": 1795
     },
     {
       "name": "Swift",
@@ -75,9 +80,14 @@
       "bytes": 1425
     },
     {
-      "name": "Mako",
-      "color": "#7e858d",
-      "bytes": 1186
+      "name": "Makefile",
+      "color": "#427819",
+      "bytes": 1165
+    },
+    {
+      "name": "PowerShell",
+      "color": "#012456",
+      "bytes": 976
     },
     {
       "name": "TeX",
@@ -101,6 +111,30 @@
     1,
     1,
     0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    20,
+    5,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
     0,
     0,
     1,
@@ -108,86 +142,62 @@
     0,
     0,
     1,
-    0,
-    0,
     1,
-    0,
-    1,
-    0,
-    18,
-    4,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     1,
     82,
+    1,
     0,
     0,
-    0,
-    0,
+    1,
     5,
+    1,
     0,
-    0,
-    26,
-    78,
-    35,
-    33,
-    0
+    27,
+    79,
+    36,
+    47,
+    25
   ],
   "weeks_from": "2026-01-04",
-  "year_total": 299,
-  "streak": 1,
-  "streak_best": 4,
+  "year_total": 353,
+  "streak": 7,
+  "streak_best": 7,
   "latest": {
-    "repo": "wormlab",
-    "date": "2026-12-26"
+    "repo": "QazaqShield-AI",
+    "date": "2026-12-28"
   },
-  "commits": 427,
-  "added": 250125,
-  "deleted": 24035,
+  "commits": 478,
+  "added": 353332,
+  "deleted": 30679,
   "hours": [
     4,
     3,
     2,
-    4,
-    2,
-    2,
-    3,
-    4,
-    4,
-    68,
-    16,
-    28,
-    21,
-    22,
     8,
+    4,
+    3,
+    7,
     6,
-    5,
-    10,
+    11,
+    69,
+    14,
+    33,
+    24,
+    24,
+    9,
+    8,
+    8,
     15,
+    16,
     21,
     12,
-    23,
-    31,
+    21,
+    30,
     14
   ],
-  "week_added": 0,
-  "week_deleted": 0,
-  "loc": 226090,
-  "updated": "2026-12-27T11:13:02Z"
+  "week_added": 56146,
+  "week_deleted": 3569,
+  "loc": 322653,
+  "updated": "2026-12-28T13:16:45Z"
 }
