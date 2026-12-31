@@ -1,13 +1,13 @@
 {
   "created": "2022-11-20T20:23:55Z",
-  "repos": 24,
-  "repos_public": 13,
+  "repos": 25,
+  "repos_public": 14,
   "stars": 15,
   "languages": [
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 4046933
+      "bytes": 4027412
     },
     {
       "name": "Python",
@@ -17,7 +17,7 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 1472872
+      "bytes": 1475996
     },
     {
       "name": "Dart",
@@ -27,7 +27,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 135609
+      "bytes": 151459
     },
     {
       "name": "C++",
@@ -35,14 +35,19 @@
       "bytes": 75246
     },
     {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 61310
+    },
+    {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 56857
     },
     {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "bytes": 38411
+      "name": "SCSS",
+      "color": "#c6538c",
+      "bytes": 15621
     },
     {
       "name": "Dockerfile",
@@ -53,6 +58,11 @@
       "name": "Shell",
       "color": "#89e051",
       "bytes": 5327
+    },
+    {
+      "name": "TeX",
+      "color": "#3D6117",
+      "bytes": 3792
     },
     {
       "name": "CMake",
@@ -70,14 +80,14 @@
       "bytes": 1795
     },
     {
+      "name": "Liquid",
+      "color": "#67b8de",
+      "bytes": 1668
+    },
+    {
       "name": "Swift",
       "color": "#F05138",
       "bytes": 1557
-    },
-    {
-      "name": "SCSS",
-      "color": "#c6538c",
-      "bytes": 1425
     },
     {
       "name": "Makefile",
@@ -88,11 +98,6 @@
       "name": "PowerShell",
       "color": "#012456",
       "bytes": 976
-    },
-    {
-      "name": "TeX",
-      "color": "#3D6117",
-      "bytes": 317
     },
     {
       "name": "Kotlin",
@@ -113,7 +118,7 @@
     0,
     1,
     0,
-    1,
+    22,
     0,
     0,
     0,
@@ -155,21 +160,21 @@
     0,
     27,
     79,
-    36,
+    37,
     47,
-    25
+    50
   ],
   "weeks_from": "2026-01-04",
-  "year_total": 353,
-  "streak": 0,
+  "year_total": 400,
+  "streak": 2,
   "streak_best": 7,
   "latest": {
-    "repo": "QalaAir",
-    "date": "2026-12-30"
+    "repo": "failopen",
+    "date": "2026-12-31"
   },
-  "commits": 478,
-  "added": 353332,
-  "deleted": 30679,
+  "commits": 583,
+  "added": 359122,
+  "deleted": 33432,
   "hours": [
     4,
     3,
@@ -177,27 +182,27 @@
     8,
     4,
     3,
-    7,
+    14,
     6,
     11,
     69,
     14,
     33,
-    24,
+    26,
     24,
     9,
     8,
     8,
     15,
-    16,
+    27,
     21,
     12,
     21,
     30,
     14
   ],
-  "week_added": 56146,
-  "week_deleted": 3569,
-  "loc": 322653,
-  "updated": "2026-12-30T11:57:04Z"
+  "week_added": 60315,
+  "week_deleted": 5624,
+  "loc": 325690,
+  "updated": "2026-12-31T12:25:50Z"
 }
