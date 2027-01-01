@@ -1,23 +1,23 @@
 {
   "created": "2022-11-20T20:23:55Z",
-  "repos": 25,
+  "repos": 45,
   "repos_public": 14,
   "stars": 15,
   "languages": [
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 4027412
-    },
-    {
-      "name": "Python",
-      "color": "#3572A5",
-      "bytes": 1656586
+      "bytes": 4032523
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 1475996
+      "bytes": 1741479
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 1667854
     },
     {
       "name": "Dart",
@@ -27,7 +27,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "bytes": 151459
+      "bytes": 159400
     },
     {
       "name": "C++",
@@ -37,7 +37,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 61310
+      "bytes": 66157
     },
     {
       "name": "PLpgSQL",
@@ -52,12 +52,12 @@
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "bytes": 5719
+      "bytes": 9183
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 5327
+      "bytes": 7874
     },
     {
       "name": "TeX",
@@ -162,19 +162,19 @@
     79,
     37,
     47,
-    50
+    83
   ],
   "weeks_from": "2026-01-04",
-  "year_total": 400,
-  "streak": 2,
+  "year_total": 433,
+  "streak": 3,
   "streak_best": 7,
   "latest": {
     "repo": "failopen",
     "date": "2026-12-31"
   },
-  "commits": 583,
-  "added": 359122,
-  "deleted": 33432,
+  "commits": 594,
+  "added": 379004,
+  "deleted": 33611,
   "hours": [
     4,
     3,
@@ -188,21 +188,21 @@
     69,
     14,
     33,
-    26,
-    24,
-    9,
-    8,
+    27,
+    28,
+    11,
+    11,
     8,
     15,
     27,
     21,
     12,
-    21,
+    22,
     30,
     14
   ],
-  "week_added": 60315,
-  "week_deleted": 5624,
-  "loc": 325690,
-  "updated": "2026-12-31T12:25:50Z"
+  "week_added": 80197,
+  "week_deleted": 5803,
+  "loc": 345393,
+  "updated": "2027-01-01T12:54:10Z"
 }
